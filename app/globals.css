@@ -1,0 +1,9 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{background:#0c0b0a;color:#ece6da;font-family:Manrope,system-ui,sans-serif}
+.btn{@apply rounded-xl px-5 py-4 text-base font-bold transition active:scale-[.98] disabled:opacity-40}
+.btn-gold{@apply btn bg-gold text-ink hover:brightness-110}
+.btn-ghost{@apply btn border border-edge text-[#ece6da] hover:border-gold}
+.input{@apply w-full rounded-xl border border-edge bg-coal px-4 py-4 text-base outline-none focus:border-gold}
+@keyframes pop{from{transform:scale(.9);opacity:0}to{transform:none;opacity:1}}
+.pop{animation:pop .3s ease-out}
+@media (prefers-reduced-motion:reduce){.pop{animation:none}}
